@@ -1,0 +1,1162 @@
+/*
+Theme Name: SagarGrup
+Theme URI: https://sagargrup.com/
+Author: Sagar Parajuli
+Author URI: https://sagar.com.np/
+Description: A custom theme for SagarGrup, a technology solutions and mobile app development company.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Tags: custom-background, custom-logo, custom-menu, featured-images, theme-options, translation-ready
+Text Domain: sagargrup
+*/
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+.gradient-bg {
+    background: linear-gradient(135deg, #007BFF 0%, #28A745 50%, #007BFF 100%);
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #007BFF, #28A745);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hover-scale {
+    transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+}
+
+.glass-effect {
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.animated-gradient {
+    background: linear-gradient(-45deg, #007BFF, #28A745, #007BFF, #28A745);
+    background-size: 400% 400%;
+    animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Colorful Page Styles */
+.colorful-page {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 123, 255, 0.1);
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.page-header-gradient {
+    background: linear-gradient(135deg, #007BFF 0%, #28A745 50%, #17A2B8 100%);
+    padding: 3rem 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.page-title-wrapper {
+    position: relative;
+    z-index: 2;
+}
+
+.colorful-title {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    animation: titleGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+    0% { text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3); }
+    100% { text-shadow: 2px 2px 20px rgba(255, 255, 255, 0.5); }
+}
+
+.title-decoration {
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, #FFD700, #FFA500, #FF6347);
+    margin: 1rem auto;
+    border-radius: 2px;
+    animation: decorationPulse 2s ease-in-out infinite;
+}
+
+@keyframes decorationPulse {
+    0%, 100% { transform: scaleX(1); }
+    50% { transform: scaleX(1.2); }
+}
+
+.colorful-content {
+    padding: 3rem 2rem;
+    background: white;
+}
+
+.colorful-content h1,
+.colorful-content h2,
+.colorful-content h3,
+.colorful-content h4,
+.colorful-content h5,
+.colorful-content h6 {
+    background: linear-gradient(135deg, #007BFF, #28A745);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    margin: 2rem 0 1rem 0;
+}
+
+.colorful-content h1 { font-size: 2rem; }
+.colorful-content h2 { font-size: 1.75rem; }
+.colorful-content h3 { font-size: 1.5rem; }
+.colorful-content h4 { font-size: 1.25rem; }
+.colorful-content h5 { font-size: 1.1rem; }
+.colorful-content h6 { font-size: 1rem; }
+
+.colorful-content p {
+    color: #495057;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.colorful-content ul,
+.colorful-content ol {
+    margin: 1.5rem 0;
+    padding-left: 2rem;
+}
+
+.colorful-content li {
+    color: #495057;
+    margin-bottom: 0.5rem;
+    position: relative;
+}
+
+.colorful-content li::before {
+    content: "▸";
+    color: #007BFF;
+    font-weight: bold;
+    position: absolute;
+    left: -1.5rem;
+}
+
+.colorful-pagination {
+    background: linear-gradient(135deg, #e9ecef, #f8f9fa);
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.colorful-pagination a {
+    background: linear-gradient(135deg, #007BFF, #28A745);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    text-decoration: none;
+    margin: 0 0.25rem;
+    transition: all 0.3s ease;
+}
+
+.colorful-pagination a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.colorful-footer {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    padding: 1.5rem 2rem;
+    border-top: 3px solid #007BFF;
+}
+
+.colorful-edit-link {
+    background: linear-gradient(135deg, #17A2B8, #6C757D);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.colorful-edit-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(23, 162, 184, 0.3);
+}
+
+/* Colorful Post Styles */
+.colorful-post {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 123, 255, 0.1);
+    overflow: hidden;
+    margin-bottom: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.colorful-post:hover {
+    transform: translateY(-5px);
+}
+
+.post-header-gradient {
+    background: linear-gradient(135deg, #28A745 0%, #007BFF 50%, #17A2B8 100%);
+    padding: 2.5rem 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.post-title-wrapper {
+    position: relative;
+    z-index: 2;
+}
+
+.colorful-post .colorful-title {
+    font-size: 2.2rem;
+}
+
+.colorful-post .colorful-title a {
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.colorful-post .colorful-title a:hover {
+    text-shadow: 2px 2px 10px rgba(255, 255, 255, 0.5);
+}
+
+.colorful-meta {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 1rem;
+    border-radius: 15px;
+    margin-top: 1rem;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.post-date-author {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.post-date,
+.post-author {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.post-date:hover,
+.post-author:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.date-icon,
+.author-icon {
+    font-size: 1rem;
+    filter: brightness(1.2);
+}
+
+.post-date time,
+.post-author .author-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.post-author .author-link:hover {
+    color: #FFD700;
+    text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+/* Colorful Comments Styles */
+.colorful-comments {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 20px;
+    padding: 2rem;
+    margin-top: 3rem;
+    box-shadow: 0 10px 30px rgba(0, 123, 255, 0.1);
+}
+
+.colorful-comments-title {
+    background: linear-gradient(135deg, #007BFF, #28A745);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.colorful-comment-list {
+    list-style: none;
+    padding: 0;
+}
+
+.colorful-comment-item {
+    margin-bottom: 2rem;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.colorful-comment-item:hover {
+    transform: translateY(-3px);
+}
+
+.colorful-comment-body {
+    padding: 2rem;
+}
+
+.colorful-comment-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.colorful-comment-author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.colorful-avatar {
+    border-radius: 50%;
+    border: 3px solid #007BFF;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+}
+
+.colorful-author-name {
+    background: linear-gradient(135deg, #007BFF, #28A745);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+}
+
+.colorful-says {
+    color: #6C757D;
+    font-style: italic;
+}
+
+.colorful-comment-metadata {
+    font-size: 0.9rem;
+}
+
+.colorful-comment-time {
+    color: #6C757D;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.colorful-comment-time:hover {
+    color: #007BFF;
+}
+
+.colorful-edit-link {
+    background: linear-gradient(135deg, #FFC107, #FF6347);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.colorful-edit-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 3px 10px rgba(255, 193, 7, 0.3);
+}
+
+.colorful-awaiting {
+    background: linear-gradient(135deg, #FFC107, #FFA500);
+    color: white;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.colorful-comment-content {
+    color: #495057;
+    line-height: 1.8;
+}
+
+.colorful-comment-content p {
+    margin-bottom: 1rem;
+}
+
+.colorful-reply {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e9ecef;
+}
+
+.reply-button-wrapper {
+    text-align: left;
+}
+
+.colorful-reply-button {
+    background: linear-gradient(135deg, #17A2B8, #007BFF);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.colorful-reply-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(23, 162, 184, 0.3);
+    color: white;
+}
+
+.colorful-no-comments {
+    background: linear-gradient(135deg, #6C757D, #495057);
+    color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Comment Form Styles */
+.colorful-comment-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.1);
+}
+
+.colorful-reply-title {
+    background: linear-gradient(135deg, #007BFF, #28A745);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.colorful-comment-field {
+    margin-bottom: 1.5rem;
+}
+
+.colorful-label {
+    display: block;
+    background: linear-gradient(135deg, #007BFF, #28A745);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.colorful-input,
+.colorful-textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.colorful-input:focus,
+.colorful-textarea:focus {
+    outline: none;
+    border-color: #007BFF;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.1);
+}
+
+.colorful-textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.colorful-submit-btn {
+    background: linear-gradient(135deg, #007BFF, #28A745);
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.2);
+}
+
+.colorful-submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 123, 255, 0.3);
+}
+
+/* Author Page Styles */
+.colorful-author-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #fda085 100%);
+    border-radius: 25px;
+    padding: 3rem 2rem;
+    margin-bottom: 3rem;
+    box-shadow: 0 20px 40px rgba(102, 126, 234, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.colorful-author-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.colorful-author-profile-card {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.author-avatar-round {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.author-avatar-round::before {
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    background: linear-gradient(45deg, #FFD700, #FFA500, #FF6347, #FFD700);
+    border-radius: 50%;
+    z-index: -1;
+    animation: borderGlow 3s ease-in-out infinite;
+}
+
+@keyframes borderGlow {
+    0%, 100% { opacity: 0.7; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.05); }
+}
+
+.colorful-author-avatar {
+    border-radius: 50%;
+    border: 4px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+    transition: transform 0.3s ease;
+    width: 120px;
+    height: 120px;
+}
+
+.colorful-author-avatar:hover {
+    transform: scale(1.1);
+}
+
+.author-name-section {
+    margin-bottom: 1.5rem;
+}
+
+.colorful-author-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    animation: titlePulse 2s ease-in-out infinite;
+}
+
+@keyframes titlePulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+}
+
+.colorful-author-role {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    display: inline-block;
+    font-weight: 500;
+}
+
+.author-bio-section {
+    margin-bottom: 2rem;
+}
+
+.colorful-author-bio {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.colorful-author-stats {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.colorful-stat-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 1.5rem 2rem;
+    border-radius: 20px;
+    text-align: center;
+    min-width: 120px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.colorful-stat-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.colorful-stat-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #FFD700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.colorful-stat-label {
+    display: block;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-top: 0.5rem;
+    font-weight: 500;
+}
+
+.colorful-website-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    border-radius: 15px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.colorful-website-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+    color: white;
+}
+
+/* Author Posts Section */
+.author-posts-section {
+    margin-top: 3rem;
+}
+
+.colorful-posts-title {
+    background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    text-align: center;
+    text-shadow: 0 0 30px rgba(102, 126, 234, 0.3);
+}
+
+.colorful-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2.5rem;
+    padding: 2rem 0;
+    position: relative;
+}
+
+.colorful-posts-grid::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 107, 107, 0.05) 0%, rgba(78, 205, 196, 0.05) 25%, rgba(69, 183, 209, 0.05) 50%, rgba(150, 206, 180, 0.05) 75%, rgba(255, 234, 167, 0.05) 100%);
+    transform: translate(-50%, -50%);
+    animation: gridBackground 15s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes gridBackground {
+    0%, 100% { transform: translate(-50%, -50%) rotate(0deg) scale(1); }
+    25% { transform: translate(-50%, -50%) rotate(90deg) scale(1.1); }
+    50% { transform: translate(-50%, -50%) rotate(180deg) scale(1); }
+    75% { transform: translate(-50%, -50%) rotate(270deg) scale(1.1); }
+}
+
+.colorful-post-tile {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 30%, #e9ecef 60%, #dee2e6 100%);
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2);
+    overflow: hidden;
+    transition: all 0.5s ease;
+    position: relative;
+    border: 3px solid transparent;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.colorful-post-tile::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, #FF6B6B, #4ECDC4, #45B7D1, #96CEB4, #FFEAA7, #DDA0DD, #FF6B6B);
+    background-size: 300% 100%;
+    animation: rainbowBorder 3s linear infinite;
+}
+
+.colorful-post-tile::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(255, 107, 107, 0.1), rgba(78, 205, 196, 0.1), rgba(69, 183, 209, 0.1), rgba(150, 206, 180, 0.1));
+    border-radius: 25px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.colorful-post-tile:hover {
+    transform: translateY(-12px) rotateX(2deg) scale(1.03);
+    box-shadow: 0 25px 50px rgba(102, 126, 234, 0.3);
+    border-color: rgba(255, 107, 107, 0.4);
+}
+
+.colorful-post-tile:hover::after {
+    opacity: 1;
+}
+
+@keyframes rainbowBorder {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 300% 50%; }
+}
+
+.colorful-tile-header {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.colorful-tile-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.colorful-tile-thumbnail:hover {
+    transform: scale(1.1);
+}
+
+.colorful-tile-placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #e9ecef, #dee2e6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+}
+
+.colorful-tile-content {
+    padding: 1.5rem;
+}
+
+.colorful-tile-category {
+    margin-bottom: 1rem;
+}
+
+.colorful-category-badge {
+    background: linear-gradient(135deg, #FF6B6B, #4ECDC4, #45B7D1, #96CEB4, #FFEAA7, #DDA0DD);
+    background-size: 400% 400%;
+    color: white;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.3);
+    animation: categoryRainbow 5s ease-in-out infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+.colorful-category-badge::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+    transition: left 0.6s ease;
+}
+
+.colorful-category-badge:hover::before {
+    left: 100%;
+}
+
+@keyframes categoryRainbow {
+    0% { background-position: 0% 50%; }
+    25% { background-position: 100% 50%; }
+    50% { background-position: 100% 100%; }
+    75% { background-position: 0% 100%; }
+    100% { background-position: 0% 50%; }
+}
+
+.colorful-tile-title {
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+.colorful-tile-title a {
+    background: linear-gradient(135deg, #FF6B6B, #4ECDC4, #45B7D1, #96CEB4, #FFEAA7, #DDA0DD);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    animation: titleRainbow 6s ease-in-out infinite;
+    position: relative;
+}
+
+.colorful-tile-title a::before {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #FF6B6B, #4ECDC4, #45B7D1);
+    transition: width 0.3s ease;
+}
+
+.colorful-tile-title a:hover {
+    transform: translateY(-3px);
+    display: inline-block;
+    animation-play-state: paused;
+    filter: brightness(1.2);
+}
+
+.colorful-tile-title a:hover::before {
+    width: 100%;
+}
+
+@keyframes titleRainbow {
+    0% { background-position: 0% 50%; }
+    25% { background-position: 100% 50%; }
+    50% { background-position: 100% 100%; }
+    75% { background-position: 0% 100%; }
+    100% { background-position: 0% 50%; }
+}
+
+.colorful-tile-excerpt {
+    color: #6C757D;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.colorful-tile-meta {
+    margin-bottom: 1.5rem;
+}
+
+.colorful-tile-date {
+    color: #6C757D;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.colorful-tile-footer {
+    text-align: center;
+}
+
+.colorful-tile-read-more {
+    background: linear-gradient(135deg, #FF6B6B, #4ECDC4, #45B7D1, #96CEB4, #FFEAA7, #DDA0DD);
+    background-size: 300% 300%;
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+    transition: all 0.4s ease;
+    box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4);
+    position: relative;
+    overflow: hidden;
+    animation: rainbowGradient 4s ease-in-out infinite;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+}
+
+.colorful-tile-read-more::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.colorful-tile-read-more:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(255, 107, 107, 0.5);
+    color: white;
+    animation-play-state: paused;
+}
+
+.colorful-tile-read-more:hover::before {
+    left: 100%;
+}
+
+@keyframes rainbowGradient {
+    0% { background-position: 0% 50%; }
+    25% { background-position: 100% 50%; }
+    50% { background-position: 100% 100%; }
+    75% { background-position: 0% 100%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Mobile Responsive Design for Author Page */
+@media (max-width: 768px) {
+    .colorful-author-header {
+        padding: 2rem 1rem;
+    }
+    
+    .colorful-author-name {
+        font-size: 2rem;
+    }
+    
+    .colorful-author-stats {
+        gap: 1rem;
+    }
+    
+    .colorful-stat-card {
+        padding: 1rem 1.5rem;
+        min-width: 100px;
+    }
+    
+    .colorful-stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .colorful-posts-title {
+        font-size: 2rem;
+    }
+    
+    .colorful-posts-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .colorful-tile-header {
+        height: 160px;
+    }
+    
+    .colorful-tile-content {
+        padding: 1rem;
+    }
+    
+    .colorful-tile-title a {
+        font-size: 1.1rem;
+    }
+    
+    /* Post meta responsive styles */
+    .post-date-author {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+    
+    .post-date,
+    .post-author {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .colorful-author-header {
+        padding: 1.5rem 0.75rem;
+    }
+    
+    .colorful-author-name {
+        font-size: 1.8rem;
+    }
+    
+    .colorful-author-avatar {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .colorful-author-stats {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .colorful-stat-card {
+        width: 100%;
+        max-width: 200px;
+    }
+    
+    .colorful-posts-title {
+        font-size: 1.5rem;
+    }
+    
+    .colorful-posts-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .colorful-tile-header {
+        height: 140px;
+    }
+    
+    .colorful-tile-title a {
+        font-size: 1rem;
+    }
+    
+    .colorful-tile-excerpt {
+        font-size: 0.9rem;
+    }
+}
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.card-hover {
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.card-hover:hover {
+    border-color: #007BFF;
+    box-shadow: 0 20px 40px rgba(0, 123, 255, 0.2);
+}
+
+.pulse-green {
+    animation: pulse-green 2s infinite;
+}
+
+@keyframes pulse-green {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.text-shadow {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation Menu */
+#site-navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+#site-navigation li {
+    margin-left: 20px;
+}
+
+#site-navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+#site-navigation a:hover {
+    color: #a7f3d0;
+}
+
+#mobile-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#mobile-menu li {
+    margin-bottom: 10px;
+}
+
+#mobile-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+#mobile-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
